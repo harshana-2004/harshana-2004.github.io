@@ -18,7 +18,7 @@ window.PORTFOLIO_CONFIG = {
 
   // ---------- Links ----------
   githubUsername: "harshana-2004",
-  linkedinUrl: "www.linkedin.com/in/harshana-praveen-b8548b356",
+  linkedinUrl: "https://www.linkedin.com/in/harshana-praveen-b8548b356/",
   resumeUrl: "assets/resume.pdf",   // put your PDF here, or set to "" to hide the button
   photo: "assets/photo.jpeg",                         // e.g. "assets/photo.jpg". Leave "" to use your GitHub avatar
   photoAlt: "Portrait of M.A.Harshana Praveen Manchanayaka",
