@@ -1,0 +1,97 @@
+{
+  "_comment": "Replace the sample data below with your own. Fill it from your LinkedIn data export (see README). Delete any section you don't need.",
+  "skills": [
+    { "category": "Languages",  "items": ["Python", "SQL", "JavaScript", "Java"] },
+    { "category": "AI / ML",  "items": ["NumPy", "pandas", "scikit-learn","Data Preprocessing","Exploratory Data Analysis (EDA)","Regression Models","Model Evaluation"] },
+    { "category": "Tools", "items": ["Git", "GitHub", "VS Code", "Linux", "Jupyter Notebook","Google Colab"] },
+    { "category": "Soft skills", "items": ["Problem Solving","Communication","Adaptability","Continuous Learning","Teamwork","Time Management"] }
+  ],
+  "experience": [
+    {
+      "role": "AI/ML Developer (Student Project)",
+      "company": "Personal Projects",
+      "location": "Sri Lanka",
+      "start": "Nov 2026",
+      "end": "Present",
+      "description": [
+        "Developing a Student Academic Performance Prediction system using Python and Machine Learning.",
+        "Performing data preprocessing, exploratory data analysis, and data visualization using Pandas, NumPy, and Matplotlib.",
+        "Training and evaluating regression models using Scikit-learn.",
+        "Continuously improving practical skills in Artificial Intelligence, Machine Learning, and Python development."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Jaffna",
+      "degree": "BSc(Hons) in Computer Science",
+      "field": "Computer Science",
+      "start": "2025",
+      "end": "2029",
+      "description": ["Studying programming, object-oriented programming, data structures and algorithms.",
+                      "Learning database management, SQL, statistics, and computer science fundamentals.",
+                      "Building practical programming skills through academic assignments and personal projects."]
+    }
+  ],
+ "achievements": [
+  {
+    "title": "Started AI/ML Development Journey",
+    "description": "Developing practical machine learning skills through Python, data analysis, and hands-on projects.",
+    "date": "2026"
+  },
+  {
+    "title": "Student Academic Performance Prediction",
+    "description": "Built a machine learning project to explore student data and predict final academic performance.",
+    "date": "2026"
+  },
+  {
+    "title": "Computer Science Undergraduate",
+    "description": "Pursuing a BSc (Hons) in Computer Science at the University of Jaffna.",
+    "date": "2025"
+  }
+ ],
+ "certifications": [
+  {
+    "name": "Introduction to Machine Learning Concepts",
+    "issuer": "Microsoft Learn",
+    "date": "2026",
+    "url": ""
+  },
+  {
+    "name": "Explore and Analyze Data with Python",
+    "issuer": "Microsoft Learn",
+    "date": "2026",
+    "url": ""
+  },
+  {
+    "name": "Fundamentals of AI Security",
+    "issuer": "Microsoft Learn",
+    "date": "2026",
+    "url": ""
+  },
+  {
+    "name": "Train and Evaluate Regression Models",
+    "issuer": "Microsoft Learn",
+    "date": "2026",
+    "url": ""
+  },
+  {
+    "name": "Introduction to Generative AI",
+    "issuer": "Google Cloud",
+    "date": "2026",
+    "url": ""
+  }
+ ],
+ "projects": [
+    {
+      "name": "Student Academic Performance Prediction",
+      "description": "A machine learning project to predict students' final academic performance based on various factors.",
+      "url": ""
+    },
+    {
+      "name": "Personal Portfolio Website",
+      "description": "Developed a personal portfolio website to showcase projects, skills, and achievements.",
+      "url": ""
+    }
+ ]
+}

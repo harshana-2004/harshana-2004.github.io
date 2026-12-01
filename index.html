@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M.A.Harshana Praveen Manchanayaka | Aspiring AI/ML Engineer | Python Developer | Computer Science Undergraduate</title>
+  <meta name="description" content="Portfolio of Your Name, an aspiring AI/ML engineer and Python developer.">
+  <meta name="theme-color" content="#0b0d17">
+  <link rel="canonical" href="https://your-github-username.github.io/">
+
+  <!-- Open Graph / Twitter: edit these to match config.js -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your Name | AI/ML &amp; Python Developer">
+  <meta property="og:description" content="Portfolio of Your Name, an aspiring AI/ML engineer and Python developer.">
+  <meta property="og:url" content="https://your-github-username.github.io/">
+  <meta property="og:image" content="https://your-github-username.github.io/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Set theme before paint to avoid a flash
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme') ||
+          (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        d.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" id="brand" aria-label="Back to top"></a>
+      <nav id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#certifications">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light theme"></button>
+        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript><p class="wrap noscript">This portfolio needs JavaScript to load my GitHub projects and experience.</p></noscript>
+
+    <!-- 1. HERO -->
+    <section class="hero wrap" id="top" aria-labelledby="hero-name">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 id="hero-name" class="grad-text"></h1>
+        <p class="hero-title" id="hero-title"></p>
+        <p class="lead" id="hero-tagline"></p>
+        <div class="btn-row" id="hero-buttons"></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="code-card">
+          <div class="code-dots"><i></i><i></i><i></i></div>
+          <pre id="hero-code"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section class="section wrap reveal" id="about" aria-labelledby="about-h">
+      <div class="section-head"><p class="kicker">Who I am</p><h2 id="about-h">About</h2></div>
+      <div class="about">
+        <div class="photo-frame" id="photo"></div>
+        <div class="about-text" id="about-text"></div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section class="section wrap" id="skills" aria-labelledby="skills-h">
+      <div class="section-head reveal"><p class="kicker">What I use</p><h2 id="skills-h">Skills</h2></div>
+      <div class="grid" id="skills-grid"></div>
+    </section>
+
+    <!-- 4. PROJECTS (live from GitHub) -->
+    <section class="section wrap" id="projects" aria-labelledby="projects-h">
+      <div class="section-head reveal">
+        <p class="kicker">Live from GitHub</p>
+        <h2 id="projects-h">Projects</h2>
+        <p class="muted" id="gh-updated" aria-live="polite"></p>
+      </div>
+      <div class="stats" id="gh-stats"></div>
+      <div class="grid" id="repo-grid" aria-busy="true"></div>
+      <div class="two-col">
+        <div class="card reveal"><h3>Language breakdown</h3><div id="lang-chart"></div></div>
+        <div class="card reveal"><h3>Latest activity</h3><div id="activity"></div></div>
+      </div>
+      <div class="card reveal" id="contrib-card" hidden><h3>Contribution graph</h3><div id="contrib"></div></div>
+      <p class="center"><a class="btn ghost" id="all-repos" target="_blank" rel="noopener">View all repositories on GitHub ↗</a></p>
+    </section>
+
+    <!-- 5. EXPERIENCE & EDUCATION (from linkedin.json) -->
+    <section class="section wrap" id="experience" aria-labelledby="exp-h">
+      <div class="section-head reveal"><p class="kicker">My path</p><h2 id="exp-h">Experience &amp; Education</h2></div>
+      <div class="two-col">
+        <div><h3 class="col-title">Experience</h3><ol class="timeline" id="exp-list"></ol></div>
+        <div><h3 class="col-title">Education</h3><ol class="timeline" id="edu-list"></ol></div>
+      </div>
+      <p class="center"><a class="btn ghost" id="linkedin-full" target="_blank" rel="noopener">View full profile on LinkedIn ↗</a></p>
+    </section>
+
+    <!-- 6. CERTIFICATIONS & ACHIEVEMENTS -->
+    <section class="section wrap" id="certifications" aria-labelledby="cert-h">
+      <div class="section-head reveal"><p class="kicker">Recognition</p><h2 id="cert-h">Certifications &amp; Achievements</h2></div>
+      <div class="two-col">
+        <div><h3 class="col-title">Certifications</h3><div class="stack" id="cert-list"></div></div>
+        <div><h3 class="col-title">Achievements</h3><div class="stack" id="ach-list"></div></div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section class="section wrap" id="contact" aria-labelledby="contact-h">
+      <div class="section-head reveal"><p class="kicker">Say hello</p><h2 id="contact-h">Contact</h2></div>
+      <div class="contact">
+        <form class="card reveal" id="contact-form">
+          <label for="c-name">Your name</label>
+          <input id="c-name" name="name" type="text" autocomplete="name" required>
+          <label for="c-email">Your email</label>
+          <input id="c-email" name="email" type="email" autocomplete="email" required>
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" name="message" rows="5" required></textarea>
+          <button class="btn primary" type="submit">Send via email</button>
+          <p class="muted small">This opens your email app with the message ready to send.</p>
+        </form>
+        <div class="card reveal">
+          <h3>Find me online</h3>
+          <ul class="social" id="social-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p id="footer-text"></p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
